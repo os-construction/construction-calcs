@@ -1,0 +1,14 @@
+{
+  "name": "construction-calcs",
+  "version": "0.1.0",
+  "description": "Dependency-free construction finance formulas: markup vs margin, pay app retainage, WIP over/under billing, earned value and EAC, tiered bond premium, bonding capacity, labor burden.",
+  "type": "module",
+  "main": "index.js",
+  "exports": "./index.js",
+  "scripts": { "test": "node --test" },
+  "keywords": ["construction", "wip", "retainage", "earned-value", "bonding", "labor-burden", "accounting"],
+  "homepage": "https://os.construction/resources/calculators",
+  "repository": "github:os-construction/construction-calcs",
+  "license": "MIT",
+  "author": "os.construction (https://os.construction)"
+}
