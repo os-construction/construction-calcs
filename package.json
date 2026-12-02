@@ -3,12 +3,50 @@
   "version": "0.1.0",
   "description": "Dependency-free construction finance formulas: markup vs margin, pay app retainage, WIP over/under billing, earned value and EAC, tiered bond premium, bonding capacity, labor burden.",
   "type": "module",
-  "main": "index.js",
-  "exports": "./index.js",
-  "scripts": { "test": "node --test" },
-  "keywords": ["construction", "wip", "retainage", "earned-value", "bonding", "labor-burden", "accounting"],
+  "main": "./index.js",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "index.d.ts"
+  ],
+  "sideEffects": false,
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test",
+    "prepublishOnly": "node --test"
+  },
+  "keywords": [
+    "construction",
+    "contractor",
+    "wip",
+    "over-under-billing",
+    "retainage",
+    "pay-application",
+    "earned-value",
+    "markup",
+    "margin",
+    "bonding",
+    "surety",
+    "labor-burden",
+    "accounting"
+  ],
   "homepage": "https://os.construction/resources/calculators",
-  "repository": "github:os-construction/construction-calcs",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/os-construction/construction-calcs.git"
+  },
+  "bugs": {
+    "url": "https://github.com/os-construction/construction-calcs/issues"
+  },
   "license": "MIT",
-  "author": "os.construction (https://os.construction)"
+  "author": "Construction OS, Inc. (https://os.construction)"
 }

@@ -17,7 +17,7 @@ Each function matches a free calculator on [os.construction](https://os.construc
 ## Use
 
 ```js
-import { wipJob, bondPremium } from './index.js';
+import { wipJob, bondPremium } from 'construction-calcs';
 
 wipJob({ contract: 1_000_000, estimatedTotalCost: 800_000, costToDate: 400_000, billedToDate: 550_000 });
 // { percentComplete: 0.5, earnedRevenue: 500000, overUnderBilling: 50000 (overbilled), ... }
@@ -29,7 +29,7 @@ bondPremium(300_000, [
 ]); // premium 5500. The rates above are an example only. Use your surety's schedule.
 ```
 
-Install from GitHub: `npm install github:os-construction/construction-calcs`. Run the tests: `npm test` (Node 18+).
+Install: `npm install construction-calcs` (Node 18+, ES modules, TypeScript types included). Run the tests from a clone: `npm test`.
 
 ## Conventions
 
